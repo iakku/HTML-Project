@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML MEDIA</title>
+</head>
+<body>
+    <center>
+        <h1>HTML Media</h1>
+        <p>The media attribute specifies what media/device the linked document is optimized for.
+            <br>
+            The media attribute can be used on the following elements:
+            <br>
+            <table cellpadding="10" cellspacing="5" boder="1">
+                <tr>
+                    <th>Elements</th>
+                    <th>Attribute</th>
+                </tr>
+                <tr>
+                    <td>&lt;a&gt;</td>
+                    <td>media</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;area&gt;</td>
+                    <td>media</td>
+                </tr>
+
+                <tr>
+                     <td>&lt;link&gt;</td>
+                    <td>media</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;source&gt;</td>
+                    <td>media</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;style&gt;</td>
+                    <td>media</td>
+                </tr>
+            </table>
+
+            <br>
+            <img src="./video.png" alt="">
+        </p>
+
+        <h2>Control Attribute</h2>
+        <p>The controls attribute is a boolean attribute. You don't need to set it to a value (controls="true" is unnecessary); its mere presence turns the feature on.
+            <br>
+            <img src="./cont.png" alt="">
+            <br>
+            <h3>Attributes</h3>
+            <strong>width and height</strong>
+            <br>
+            <p>It sets the dimensions of the player.</p>
+            <br>
+            <img src="./wid.png" alt="">
+            <br>
+            <strong>autoplay</strong>
+            <br>
+            <p>This attribute will make the video start playing as soon as the page loads.
+                <br>
+                <img src="./auto.png" alt="">
+            </p>
+            <br>
+            <strong>loop</strong>
+            <br>
+            <p> Makes the video automatically restart from the beginning when it finishes. Great for background videos.</p>
+            <br>
+            <strong>poster</strong>
+            <br>
+            <p>This is a fantastic feature for user experience. It specifies an image to display before the video is played, just like a YouTube thumbnail.
+                <br>
+                <img src="./post.png" alt="">
+            </p>
+        </p>
+
+        <h2> The &lt;audio&gt; Tag</h2>
+            <p>The HTML &lt;audio&gt; element is used to play an audio file on a web page.
+                <br>
+                <img src="./audio.png" alt="">
+                <br>
+                It also uses the same formate as  video like control , autoplay , loop , mute etc.
+            </p>
+
+        <h2>Important Notes</h2>
+        <p>
+            Not all web browsers support the same video file formats.
+            <br>
+            <img src="./note.png" alt="">
+            <ol>
+                <li><strong>.mp4 (H.264 codec)</strong> : This is the most widely supported format today. Almost all modern browsers can play it.</li>
+                <li><strong>.webm (VP8/VP9 codec)</strong> : This is an open-source format heavily promoted by Google. It has excellent support in Chrome and Firefox.</li>
+                <li><strong>.ogg (Theora codec)</strong> : This was an older open-source alternative, more popular before .webm took over.</li>
+            </ol>
+        </p>
+
+        <h2>Comparison Table</h2>
+        <table cellpadding="10" cellspacing="5" boder="1">
+            <tr>
+                <th>Feature</th>
+                <th>Example 1 <br> (&lt;source&gt; Method)</th>
+                <th>Example 2 <br> (scr Method)</th>
+            </tr>
+
+            <tr>
+                <td>Browser Compatibility</td>
+                <td><strong>Excellent</strong>Provides multiple formats as fallbacks.</td>
+                <td><strong>Good , but not guaranteed</strong>Relies on a single format.</td>
+            </tr>
+
+            <tr>
+                <td>Flexibility</td>
+                <td>High. You can list many different formats.</td>
+                <td>Low. Only one format is possible.</td>
+            </tr>
+
+            <tr>
+                <td>Simplicity</td>
+                <td>More complex. Requires multiple lines and files.</td>
+                <td>Very simple. Requires only one line.</td>
+            </tr>
+
+            <tr>
+                <td>Fallback for Old Browsers</td>
+                <td>Excellent. Provides custom text if the &lt;video&gt; tag fails.</td>
+                <td>None.</td>
+            </tr>
+
+            <tr>
+                <td>Best Use Case</td>
+                <td>Public-facing websites where you need to support all users.</td>
+                <td>Quick tests, internal projects, or when you are 100% certain your target audience supports your one format.</td>
+            </tr>
+        </table>
+
+        <h2>Two Ways to create the Copyright Symbol &copy; </h2>
+        <p>You can use either the entity name or the entity number. Both produce the exact same result. The entity name is generally easier to remember.
+            <br>
+            <ol>
+                <li><strong>Using the Entity Name</strong></li>
+                <p>This is the most common and readable method.
+                <br>
+                <strong>Example</strong>
+                <br>
+                <img src="./copy1.png" alt="">
+                <br>
+                <strong>Output</strong>
+                <br>
+                Copyright &copy; 2024 My Awesome Website. All Right Reserved.
+                </p>
+                <li><strong> Using the Entity Number</strong></li>
+                <p>
+                    This method uses the character's numerical code. It works just as well but is less descriptive.
+                    <br>
+                    <strong>Example</strong>
+                    <br>
+                    <img src="./copy2.png" alt="">
+                    <br>
+                    <strong>Output</strong>
+                    <br>
+                    Copyright &copy; 2024 My Awesome Website. All Right Reserved.
+                </p>
+            </ol>
+
+            <h3>Other Common Symbol Entities</h3>
+            <img src="./other.png" alt="">
+        </p>
+
+
+         <table cellpadding="10" cellspacing="5" boder="1">
+            <tr>
+                <td>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </td>
+
+
+                <td>
+                    <a href="lecture4.html">
+                        Previous
+                    </a>
+                </td>
+            </tr>
+        </table>
+
+
+        <h2>To learn more vist the Video Link</h2>
+        <a href="https://www.youtube.com/watch?v=1pcikNlDB-4&list=PLQEaRBV9gAFsistSzOgnD4cWgFGRVda4X&index=1">
+            Click to Open
+        </a>
+
+        
+    </center>
+</body>
+</html>

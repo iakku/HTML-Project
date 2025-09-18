@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in HTML</title>
+</head>
+<body>
+    <center>
+        <h1>Forms in HTML</h1>
+        <p>HTML forms are a fundamental part of web development, allowing users to input and submit data to a server. They are defined using the &lt;form&gt; tag and contain various interactive controls for collecting different types of information.
+            <br>
+            <strong>Syntax</strong>
+            <br>
+            <img src="./form.png" alt="" >
+        </p>
+
+
+        <h2>The First Principle: The Web Needs to Be a Two-Way Street</h2>
+        <p>The fundamental truth is that a website isn't just a brochure for you to read. For the web to be useful, it needs a way to collect information from the user and send it back to the server.
+            Without this, you couldn't log in, search for a video, buy a product, post a comment, or send a message. The web would be a read-only library.</p>
+        
+        <h2>The &lt;input&gt; Element</h2>
+        <p>This is the most common form tag. It's a self-closing tag that creates an input field. Its behavior changes based on its type attribute.
+            <br>
+            <strong>Syntax</strong>
+            <br>
+            &lt;input type = "text"&gt; 
+            <br>
+            <img src="./input.png" alt="" >
+
+            <h3>Input Types</h3>
+            <h4>type="password"</h4>
+            <p>It masks the input with dots or asterisks.
+                <br>
+                <img src="./pas.png" alt="">
+            </p>
+
+            <h4>type="number" with min and max</h4>
+            <p>
+                To create an HTML input field that accepts only numerical values within a specified range, the type="number" attribute is used in conjunction with the min and max attributes.
+                <br>
+                <img src="./num.png" alt="">
+            </p>
+            <h4>type="date"</h4>
+            <p>
+                A date type is a fundamental data type in computing that represents a specific day in the Gregorian calendar, often with a corresponding time component.
+                <br>
+                <img src="./date.png" alt="">
+            </p>
+            <h4>type="color"</h4>
+            <p>
+                It defines a color picker.The default value is #000000 (black). The value must be in seven-character hexadecimal notation.
+                <br>
+                <img src="./color.png" alt="">
+            </p>
+            <h4>type="range"</h4>
+            <p>
+                It defines a control for entering a number whose exact value is not important (like a slider control).
+                <br>
+                <img src="./range.png" alt="">
+            </p>
+            <h4>type="file"</h4>
+            <p>
+                It defines a file-select field and a "Browse" button for file uploads.
+                <br>
+                <img src="./file.png" alt="">
+            </p>
+
+        </p>
+
+        <h2>The &lt;label&gt;</h2>
+        <p>The &lt;label&gt; tag in HTML is used to define a label for an input element in a web form. It is crucial for creating accessible and user-friendly forms, as it associates descriptive text with form controls like &lt;input&gt;, &lt;textarea&gt;, &lt;select&gt;, &lt;meter&gt;, &lt;output&gt;, &lt;progress&gt;, or &lt;button&gt; .
+            <br>
+            <strong>Syntax</strong>
+            <br>
+            <img src="./label.png" alt=""> 
+        </p>
+
+        <h2>ID and FOR</h2>
+        <p><strong>ID</strong>
+        <br>
+        The id attribute is used to point to a specific style declaration in a style sheet. It is also used by JavaScript to access and manipulate the element with the specific id.
+        <br>
+        <strong>FOR</strong>
+        <br>
+        The for= attribute in the label is used to link the label to one specific input on the page.
+        <br>
+        <img src="./id and for.png" alt="">
+        </p>
+
+        <h2>Submit</h2>
+        <p>
+         We wrap all our form fields in a&lt;form&gt; tag. This tag acts as the main container that tells the browser, "Everything inside here is part of one single submission."We add a button that tells the form to submit. The simplest way is &lt;input type="submit"&gt;.
+        <strong>Form Structure</strong>
+        <br>
+        <img src="./formst.png" alt="">
+        </p>
+
+        <h2>Name Attribute</h2>
+        <p>The name attribute in an HTML form element, and its associated input elements, serves a crucial role in identifying and processing form data.
+            <br>
+            <strong>For Example</strong>
+            <br>
+            <img src="./name.png" alt="">
+            <br>
+            This image shows us the use of name attribute . Here one name attribute is firstName that will give the data about first name of the user whatever the user types and similarly the second one is lastName which will give the data about the user whatever the user types.
+        </p>
+
+        <h2>Radio Button</h2>
+        <p>Radio buttons are a type of input element in HTML used when users need to choose one option from a set of predefined choices. They are created using the &lt;input type="radio"&gt; tag and must be grouped using the same name attribute to ensure only one selection is possible at a time .
+            <br>
+            <img src="./radio.png" alt="">
+            <br>
+            <strong>Break down above attributes</strong>
+            <br>
+            1. type="radio": Creates the circular radio button.
+            <br>
+            2. name="shirtSize": This is the critical part. Because all three have the same name, the browser knows they are a single group and will only let you select one.
+            <br>
+            3. id="sizeS": Each input still needs a unique id so its specific label can connect to it.
+            <br>
+            4. value="small": This is the actual data that will be sent to the server if this option is selected. If the user clicks "Small", the form will send shirtSize=small. Without the value, the data would be meaningless.
+        </p>
+
+        <h2>Checkboxes</h2>
+        <p>An HTML checkbox is a form control element that enables users to select one or more options from a predefined list. It is created using the &lt;input&gt; tag with the type attribute set to "checkbox". 
+            <br>
+            <img src="./check.png" alt="">
+            <br>
+            <strong>Break down above attributes</strong>
+            <br>
+            1. type="checkbox": Creates the square checkbox.
+            <br>
+            2. name="toppings": All three share this name, telling the server they are all "toppings".
+            <br>
+            3. id="toppingPep": Each has a unique id for its label.
+            <br>
+            4. value="pepperoni": Each has a unique value to identify which topping was chosen.
+        </p>
+
+        <h2>Button</h2>
+        <p>It's a container tag, meaning it has an opening and closing tag. This allows you to put other HTML elements inside it.
+            <br>
+            <img src="./button.png" alt="">
+            <br>
+            <strong>Break down above attributes</strong>
+            <br>
+            1. &lt;button&gt;: The container for the button.
+            <br>
+            2. type="submit": This is very important. This attribute tells the button to act as a form submit button. (It can also be type="button" for JavaScript or type="reset").
+            <br>
+            3. &lt;strong&gt;Submit &lt;/strong&gt; We can now put other HTML tags, like &lt;strong&gt;or even an &lt;img&gt; right inside our button!
+        </p>
+
+        <h2>&lt;textarea&gt;</h2>
+        <p>
+            The &lt;textarea&gt; tag defines a multi-line text input control.The &lt;textarea&gt; element is often used in a form, to collect user inputs like comments or reviews.A text area can hold an unlimited number of characters, and the text renders in a fixed-width font (usually Courier).
+            <br>
+            <img src="./textarea.png" alt="">
+            <br>
+            <strong>Break down above attributes</strong>
+            <br>
+            1. &lt;textarea&gt; : its for multiple-line input. 
+            <br>
+            2. id : It gives a unique identity .
+            <br>
+            3. rows : It give row to the textarea . This attribute controls the visible height of the text area, suggesting it should be about 4 lines of text tall.
+            <br>
+            4. cols : (columns) It give the column to the textarea . This controls the visible width, suggesting it should be about 50 characters wide.
+        </p>
+
+        <h2>&lt;select&gt;</h2>
+        <p>
+            The &lt;select&gt; element is used to create a drop-down list. The &lt;select&gt; element is most often used in a form, to collect user input.
+            <br>
+            <img src="./select.png" alt="">
+            <br>
+            <strong>Break down above attributes</strong>
+            <br>
+            1. &lt;select&gt;: This is the main container for the dropdown. The id and name attributes go on this tag.
+            <br>
+            2. &lt;option&gt;: Each individual choice in the dropdown is an &lt;option&gt; tag.
+            <br>
+            3. value Attribute on &lt;option&gt;: This is the data that gets sent to the server. The text between the tags (India) is what the user sees.
+        </p>
+
+        <h2>Required</h2>
+        <p>
+            The required attribute in HTML is a boolean attribute used within form elements to specify that a field must be filled out before the form can be submitted. When present, it triggers the browser's built-in validation, preventing submission and displaying an error message if the field is empty. 
+            <br>
+            <img src="./req.png" alt="">
+        </p>
+
+        <h2>Placeholder</h2>
+        <p>
+            The placeholder attribute in HTML provides a short hint or example text within an input field or a textarea. This hint is displayed before the user enters any value into the field.
+            <br>
+            <img src="./place.png" alt="">
+        </p>
+
+        <h2>Mini Project</h2>
+        <p>Create a University Registration Form</p>
+        <a href="https://github.com/iakku/Form"><strong>Source Code</strong></a>
+
+         <table cellpadding="10" cellspacing="5" boder="1">
+            <tr>
+                <td>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </td>
+
+                <td>
+                    <a href="lecture3.html">Previous</a>
+                </td>
+
+                <td>
+                    <a href="lecture5.html">
+                        Next
+                    </a>
+                </td>
+            </tr>
+        </table>
+
+        <h2>To learn more vist the Video Link</h2>
+        <a href="https://www.youtube.com/watch?v=k78lNSAB8VY&list=PLQEaRBV9gAFvuqteq8ue-jANYIBD2H9BF&index=3">
+            Click to Open
+        </a>
+
+    </center>
+</body>
+</html>

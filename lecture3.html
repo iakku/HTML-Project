@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Path System</title>
+</head>
+<body>
+    <center>
+        <h1>File Path System</h1>
+        <p>
+            <h2>1. The First Principle (The Fundamental Truth)</h2>
+            The most fundamental truth is this: A website is not one single file.It's a collection of different files (HTML, CSS, JavaScript, images, videos, fonts) that all need to work together. These files are organized into folders, just like documents on your computer.
+
+            <h2>2.  The Core Problem</h2>
+            Now we have a core problem: If your index.html file needs to display an image named logo.png, how does the HTML file tell the browser where to find logo.png? You can't just say src="logo.png" and expect it to work every time. What if the logo is in an images folder? What if it's on a completely different website? The browser needs an exact, unambiguous address to locate the file. A file path is that address.
+        </p>
+
+        <h2>Types of Path</h2>
+        <ol>
+            <li><strong>Relative File Paths </strong>(The Most Important for Your Projects)</li>
+            <p>A relative file path gives directions to a file starting from the location of the file you are currently in. You will use this 99% of the time for linking your own files together (images, CSS, other HTML pages).</p>
+            <br>
+            <img src="./relative.png" alt="" height="500" width="600">
+            <li><strong>Absolute File Paths</strong></li>
+            <p>An absolute file path gives the full, complete URL to a resource on the web. It starts with http:// or https://.
+                <br>
+                <h3>When to use it</h3>
+                We use this path when our linking to a resource that is <strong>NOT IN OUR OWN WEBSITE</strong> .
+                <br>
+                <h3>Absolute Path in Window and MacOS/Lunix</h3>
+                <br>
+                <img src="./absolute.png" alt="" height="500" width="600">
+            </p>
+        </ol>
+        <br>
+
+        <h2>HTML Boilerplate Code</h2>
+
+        <h3>1. The First Principle (The Fundamental Truth)</h3>
+        <p>The fundamental truth is that a web browser is a program that needs specific, predictable instructions to do its job. It cannot guess your intentions. You can't just give it a file with a &lt;h1 tag and expect it to know what kind of document it is, what language it's in, or how to render it properly.</p>
+        
+        <h3>2. The Core Problem</h3>
+        <p>We need a way to give the browser essential "setup information" before it starts rendering our visible content (like paragraphs and images). This setup information needs to answer critical questions:</p>
+        <br>
+        <ul>
+            <li>"What version of HTML am I reading?" (So I know which rules to follow).</li>
+            <li>"What character encoding should I use?" (So characters like ©, ', or ₹ are displayed correctly and not as gibberish like â€™).</li>
+            <li>"What should the title of the browser tab be?"</li>
+            <li>"How should this page behave on a mobile device vs. a desktop?"</li>
+        </ul>
+
+        <h3>3. The Logical Solution - The Boilerplate</h3>
+        <p>The solution is to create a standard, universal starting template—a boilerplate . This is a block of code that you will start every single HTML file with. It's not something you need to reinvent each time; you just copy-paste it and fill in the blanks.It's the "blueprint of the house" that you need before you can start putting in the walls (&lt;h1) and windows (&lt;img).</p>
+        
+        <h3>Syntax of HTML page</h3>
+        <pre>
+            <code>
+                &lt;!doctype html&gt;
+                &lt;html lang="en"&gt;
+                &lt;head&gt;
+                &lt;meta charset="utf-8"&gt;
+                &lt;title&gt;My first page&lt;/title&gt;
+                &lt;/head&gt;
+                &lt;body&gt;
+                &lt;h1&gt;Hello, web!&lt;/h1&gt;
+                &lt;p&gt;This is a paragraph.&lt;/p&gt;
+                &lt;/body&gt;
+                &lt;/html&gt;
+            </code>
+        </pre>
+
+        <br>
+
+        <h3>Each Line Explanation of HTML Boilerplate</h3>
+        <ol>
+            <li>&lt;!doctype html&gt;</li>
+            <p>This is the very first line and it's called the Document Type Declaration. In modern HTML5, it's incredibly simple. This specific line tells the browser: "Use the latest, standard-compliant mode for rendering this HTML document." It's a switch that prevents the browser from falling back into "quirks mode" (an old mode for rendering non-standard pages). It must always be the first thing in your file.</p>
+            <li>&lt;html lang="en"&gt;</li>
+            <p>This is the root element that wraps your entire page. The lang="en" attribute declares that the primary language of the page content is English. This is very important for accessibility and SEO. You'd change "en" to "es" for Spanish, "hi" for Hindi, etc.</p>
+            <li> &lt;head&gt; &lt;/head&gt;</li>
+            <p>The &lt;head&gt; section is the container for this metadata. Nothing you put inside the &lt;head&gt; will be displayed in the main browser window.</p>
+            <li>&lt;meta charset="utf-8"&gt;</li>
+            <p>This meta tag explicitly tells the browser to use UTF-8, which is the universal standard character set for the web. It can represent almost any character and symbol from any language in the world. This line is essential to prevent text-encoding issues.</p>
+            <li>&lt;meta name="viewport"&gt;</li>
+            <p>This specific meta tag is the cornerstone of responsive design.[width=device-width: This tells the browser: "Make the page's width equal to the screen width of the device it's being viewed on." , initial-scale=1.0: This sets the initial zoom level to 100% when the page is first loaded.]. In simple terms: this line tells the browser to render the page in a way that is optimized for mobile screens.</p>
+            <li>&lt;title&gt; &lt;/title&gt;</li>
+            <p>The &lt;title&gt; tag sets the text that appears in the browser tab, in bookmark lists, and in search engine results. It's a critical piece of metadata for both usability and SEO.</p>
+            <li>&lt;body&gt; &lt;/body&gt;</li>
+            <p>The &lt;body&gt; section is the container for everything the user will actually see on the page: your headings, paragraphs, images, links, tables, etc. All the tags you've learned so far go inside the &lt;body&gt; .</p>
+        </ol>
+        
+        <p>The HTML boilerplate isn't just a random collection of tags. Each line serves a critical, logical purpose to ensure your webpage is rendered correctly, is accessible, is mobile-friendly, and is understood by search engines. It is the non-negotiable starting point for every web page you will ever create.</p>
+
+        <h2>ASCII Values [American Standard Code for Information Interchange]</h2>
+        <p>This values are numerical codes that represent characters like letters, numbers, and symbols in a computer. Standard ASCII uses 7 bits to represent 128 characters (0-127), including uppercase and lowercase English letters, digits, and common punctuation, while Extended ASCII uses 8 bits for 256 characters, adding symbols and support for other languages</p>
+        <br>
+        <img src="./ASCII-Table.png" alt="" height="500" width="600">
+
+        <h2>The &lt;div&gt; tag</h2>
+        <p>The div tag in HTML, short for "division," is a fundamental block-level element used for grouping and structuring content on a webpage. It serves as a generic container for other HTML elements and content, and it does not inherently provide any visual formatting or styling. </p>
+        <br>
+        <img src="./div.png" alt="" height="500" width="600">
+
+        <h2>Class and ID </h2>
+        <p>class and id are attributes used to identify and select elements, primarily for styling with CSS and manipulating with JavaScript.
+            <br>
+            <strong>Attributes</strong>
+            <br>
+            The id attribute is used to uniquely identify a single HTML element within an entire document. No two elements on the same page should have the same id. It's ideal for targeting specific, unique elements, such as a main header, a unique navigation menu, or a specific section that requires distinct styling or functionality.
+            <br>
+            <strong>Class Attributes</strong>
+            The class attribute can be applied to multiple HTML elements, allowing you to group elements that share common characteristics or require similar styling. It's suitable for applying the same styles or behaviors to multiple elements, such as all buttons, specific types of text, or elements that belong to a certain category. An element can also have multiple classes, separated by spaces.
+        </p>
+        <br>
+        <img src="./class.png" alt="" height="500" width="600">
+
+        <h2>Span Tag</h2>
+        <p>The &lt;span&gt; tag in HTML is an inline-level element used to group and apply styling or scripting to a specific portion of text or other inline content within a larger block of text, such as a paragraph or heading. </p>
+        <br>
+        <img src="./span.png" alt="" height="500" width="600">
+
+        <h2>&lt;header&gt;</h2>
+        <p> This is the box for the introductory content at the top of your page or a section. It typically contains your logo, site navigation (&lt;nav&gt;), and main heading.</p>
+
+        <h2>&lt;footer&gt;</h2>
+        <p>The box for the closing content at the bottom. It usually contains copyright info, contact details, and secondary links.</p>
+
+        <h2>&lt;main&gt;</h2>
+        <p>This is the most important one. It defines the main, unique content of that specific page. It should not contain things that are repeated on every page (like the header or footer). There should only be one &lt;main&gt; tag per page.</p>
+
+         <table cellpadding="10" cellspacing="5" boder="1">
+            <tr>
+                <td>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </td>
+
+                <td>
+                    <a href="Lectures2.html">Previous</a>
+                </td>
+
+                <td>
+                    <a href="lecture4.html">
+                        Next
+                    </a>
+                </td>
+            </tr>
+        </table>
+
+        <h2>To learn more vist the Video Link</h2>
+        <a href="https://www.youtube.com/watch?v=k78lNSAB8VY&list=PLQEaRBV9gAFvuqteq8ue-jANYIBD2H9BF&index=3">
+            Click to Open
+        </a>
+
+    </center>
+</body>
+</html>
